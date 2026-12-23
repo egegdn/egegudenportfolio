@@ -1,22 +1,23 @@
 # Ege Güden | Portfolio
 
-Kişisel portfolyo sitesi. Dijital Oyun Tasarımı öğrencisi (Doğuş Üniversitesi) için: Blender sahneleri, karakter tasarımı, RotaNet iş analizi vakası, mini oyun ve interaktif 3D model.
+Kişisel portfolyo sitesi. Blender sahneleri, karakter tasarımı, RotaNet iş analizi vakası, mini oyun ve interaktif 3D model içerir. Türkçe ve İngilizce.
 
 Canlı site: https://egeguden.netlify.app
 
 ## İçerik
-- `index.html` — tüm site (HTML, CSS, JS; TR/EN dil desteği)
-- `img/` — çalışma görselleri
-- `model/terminal.glb` — hero bölümündeki 3D model (Three.js ile yüklenir)
+
+- `index.html`: sitenin tamamı. Görseller, video, fontlar ve 3D model de bu dosyanın içinde.
+- `og-image.jpg`: bağlantı paylaşıldığında çıkan önizleme görseli
+- `Ege_Guden_CV.pdf`: siteden indirilen CV
 
 ## Teknoloji
-Saf HTML, CSS ve JavaScript. Three.js (CDN), Web Audio, Canvas. Derleme adımı yok.
+
+HTML, CSS ve JavaScript. 3D model Three.js ile (CDN üzerinden) çalışır. Derleme adımı yok.
 
 ## Yerelde çalıştırma
+
 ```
 python3 -m http.server 8000
 ```
-Sonra http://localhost:8000 adresini aç. (`index.html`'i çift tıklayıp açınca 3D model yüklenmeyebilir, bir sunucu gerekir.)
 
-## Yayına alma
-Netlify'a klasörü sürükleyip bırakmak yeterli.
+Sonra http://localhost:8000 adresini aç.
